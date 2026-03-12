@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8"/>
+<title>Microsoft 365 — Sign In</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#f2f2f2; font-family:'Segoe UI',Arial,sans-serif; display:flex; align-items:center; justify-content:center; min-height:100vh; }
+  .card { background:#fff; width:440px; padding:44px; box-shadow:0 2px 6px rgba(0,0,0,0.15); }
+  .logo { font-size:22px; font-weight:700; color:#1a1a1a; margin-bottom:24px; letter-spacing:0.5px; }
+  .logo span { color:#0078d4; }
+  h1 { font-size:24px; font-weight:600; color:#1a1a1a; margin-bottom:8px; }
+  p { font-size:14px; color:#444; margin-bottom:24px; }
+  input[type=text], input[type=password] {
+    width:100%; padding:8px 0; border:none; border-bottom:1px solid #ccc;
+    font-size:15px; outline:none; margin-bottom:24px; background:transparent;
+    transition: border-color 0.2s;
+  }
+  input:focus { border-bottom-color:#0078d4; }
+  .btn { width:100%; background:#0078d4; color:#fff; border:none; padding:10px; font-size:15px; cursor:pointer; font-weight:600; margin-bottom:16px; }
+  .btn:hover { background:#006cbf; }
+  .links { font-size:13px; color:#0078d4; cursor:pointer; margin-bottom:32px; }
+  .divider { border:none; border-top:1px solid #eee; margin:20px 0; }
+  .create { font-size:13px; color:#0078d4; cursor:pointer; }
+  .notice { font-size:11px; color:#999; margin-top:24px; line-height:1.5; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="logo"><span>Microsoft</span></div>
+  <h1>Sign in</h1>
+  <p>to continue to Microsoft 365</p>
+  <form method="POST" action="/submit/{{ user_id }}/{{ campaign_id }}">
+    <input type="text" name="email" placeholder="Email, phone, or Skype" required/>
+    <input type="password" name="password" placeholder="Password" required/>
+    <div class="links">Forgot password?</div>
+    <button type="submit" class="btn">Sign in</button>
+  </form>
+  <hr class="divider"/>
+  <div class="create">Create one! Sign up for a new account</div>
+  <div class="notice">
+    By signing in you agree to the Microsoft Services Agreement and Privacy Statement.
+  </div>
+</div>
+</body>
+</html>

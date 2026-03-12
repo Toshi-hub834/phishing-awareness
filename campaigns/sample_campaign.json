@@ -1,0 +1,14 @@
+{
+  "id": "camp_001",
+  "name": "IT Security Alert - Password Reset",
+  "template": "office365",
+  "target_department": "All Staff",
+  "created": "2026-03-12",
+  "targets": [
+    {"id": "u001", "name": "John Smith", "email": "john.smith@company.com", "department": "Finance"},
+    {"id": "u002", "name": "Anna Davis", "email": "anna.davis@company.com", "department": "HR"},
+    {"id": "u003", "name": "Mark Wilson", "email": "mark.wilson@company.com", "department": "IT"},
+    {"id": "u004", "name": "Sarah Brown", "email": "sarah.brown@company.com", "department": "Finance"},
+    {"id": "u005", "name": "Tom Harris", "email": "tom.harris@company.com", "department": "Management"}
+  ]
+}
